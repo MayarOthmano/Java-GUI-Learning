@@ -38,10 +38,8 @@ class frame{
 
         bold.addItemListener(new checkboxhandler());
         Italic.addItemListener(new checkboxhandler());
-        
 
-
-
+    
     }
 }
 
