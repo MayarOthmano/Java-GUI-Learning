@@ -1,4 +1,4 @@
-package GUIComponents;
+
 
 public class GUIIntroduction {
 

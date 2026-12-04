@@ -1,4 +1,4 @@
-package GUIComponents;
+
 import javax.swing.*;//swing GuI component declaration in package Javax.swing
 import java.awt.*;
 import javax.swing.event.*;

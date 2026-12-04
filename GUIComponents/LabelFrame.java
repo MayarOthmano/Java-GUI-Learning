@@ -1,6 +1,4 @@
 
-package GUIComponents;
-
 import javax.swing.*;
 import java.awt.*;
 
@@ -43,6 +41,8 @@ public class LabelFrame extends JFrame {
     public static void main(String args[]) {
 
         LabelFrame frame1 = new LabelFrame();
+        
+
 
     }
 }
