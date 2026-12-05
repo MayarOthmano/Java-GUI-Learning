@@ -14,6 +14,7 @@ public class combobox extends JFrame {
 
         add(l);
         add(Emoji);
+        Emoji.setMaximumRowCount(3);
         Emoji.addItemListener(new ItemListener(){
             public void itemStateChanged(ItemEvent e)
             {
