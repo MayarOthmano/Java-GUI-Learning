@@ -1,0 +1,6 @@
+/**
+ * keyListener
+ */
+public interface keyListener {
+
+}
